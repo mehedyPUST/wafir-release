@@ -2,6 +2,6 @@
   "versionCode": 4,
   "versionName": "1.1.2",
   "apkUrl": "https://github.com/mehedyPUST/wafir-release/releases/download/v1.1.2/app-release.apk",
-  "releaseNotes": "Numeric Field Focus Will Open Numeric Key Only",
+  "releaseNotes": "Wallet management Issues Fix",
   "forceUpdate": false
 }
